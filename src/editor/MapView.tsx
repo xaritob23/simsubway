@@ -12,7 +12,7 @@ const TILE_PROVIDERS: Record<TilesKey, { url: string; opts: L.TileLayerOptions }
     opts: { attribution: '&copy; OSM', maxZoom: 19 },
   },
   'carto-dark': {
-    url: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+    url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
     opts: { attribution: '&copy; OSM &copy; CARTO', subdomains: 'abcd', maxZoom: 19 },
   },
   esri: {
